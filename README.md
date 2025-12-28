@@ -28,7 +28,7 @@ Sistema de gerenciamento de estoque desenvolvido em Java, focado no controle de 
 
 ### 1. Clonando o Repositório
 ```bash
-git clone [https://github.com/SEU_USUARIO/sistema-estoque-java.git](https://github.com/SEU_USUARIO/sistema-estoque-java.git)
+git clone [https://github.com/JevScript/Monitor_Toner.git]
 
 2. Configurando o Banco de Dados (Supabase)
 O projeto utiliza PostgreSQL. Configure as credenciais de acesso na classe de conexão (ex: src/br/com/estoque/dao/ConexaoBanco.java):
