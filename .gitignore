@@ -1,0 +1,20 @@
+# Arquivos compilados (Java)
+*.class
+*.jar
+*.war
+
+# Pastas de IDEs (Eclipse, VS Code, IntelliJ)
+.settings/
+.classpath
+.project
+.vscode/
+.idea/
+*.iml
+bin/
+target/
+
+# Arquivos de sistema e executáveis gerados
+*.exe
+*.log
+Thumbs.db
+.DS_Store
